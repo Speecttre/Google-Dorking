@@ -42,7 +42,7 @@ def check_status_code(domain, dork):
 def main():
     try:
         # Opening the dork_list.txt file
-        with open("dork_list.txt", "r", encoding='utf-8') as file:
+        with open("all-google-dorks", "r", encoding='utf-8') as file:
             # Reading and processing each line of the file
             for dork in file:
                 dork = dork.strip()  # Removing extra spaces from each line
@@ -66,3 +66,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
